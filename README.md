@@ -16,7 +16,7 @@ Served by a validated **FastAPI** inference API and visualized in an immersive *
 
 [Screenshots](#screenshots) | [Features](#features) | [Quick Start](#quick-start) | [API Reference](#api-reference) | [Roadmap](#roadmap)
 
-<img src="mh-frontend\src\assets\Screenshot (743).png" alt="Daybreak result screen showing a score of 6.9 out of 10 with a 3D sun and orbiting habit spheres" width="100%">
+<img src="mh-frontend\src\assets\Screenshot (752).png" alt="Daybreak result screen showing a score of 6.9 out of 10 with a 3D sun and orbiting habit spheres" width="100%">
 
 </div>
 
@@ -45,21 +45,21 @@ Served by a validated **FastAPI** inference API and visualized in an immersive *
 <table>
   <tr>
     <td width="50%">
-      <img src="mh-frontend\src\assets\Screenshot (740).png" alt="Step 1: About you">
+      <img src="mh-frontend\src\assets\Screenshot (749).png" alt="Step 1: About you">
       <br><sub><b>Step 1: About you.</b> Age, gender, academic level and country.</sub>
     </td>
     <td width="50%">
-      <img src="mh-frontend\src\assets\Screenshot (741).png" alt="Step 2: Your screen habits">
+      <img src="mh-frontend\src\assets\Screenshot (750).png" alt="Step 2: Your screen habits">
       <br><sub><b>Step 2: Your screen habits.</b> Platform, purpose, daily usage and phone unlocks. The sun starts to rise.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <img src="mh-frontend\src\assets\Screenshot (742).png" alt="Step 3: Sleep, study and stress">
+      <img src="mh-frontend\src\assets\Screenshot (751).png" alt="Step 3: Sleep, study and stress">
       <br><sub><b>Step 3: Sleep, study and stress.</b> The last inputs before the model runs.</sub>
     </td>
     <td width="50%">
-      <img src="mh-frontend\src\assets\Screenshot (748).png" alt="Result: score with habit snapshot">
+      <img src="mh-frontend\src\assets\Screenshot (752).png" alt="Result: score with habit snapshot">
       <br><sub><b>Result.</b> The predicted score, a habit snapshot and the sun settled at its final height.</sub>
     </td>
   </tr>
