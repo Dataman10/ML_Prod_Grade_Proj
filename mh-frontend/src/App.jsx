@@ -4,7 +4,8 @@ import { MeshDistortMaterial, Sparkles } from "@react-three/drei";
 import * as THREE from "three";
 
 // ---------- Config ----------
-const API = import.meta.env.VITE_API_URL ?? "http://127.0.0.1:8000";
+const API =
+  import.meta.env.VITE_API_URL ?? "https://ml-prod-grade-proj-1.onrender.com";
 const MAX_SCORE = 10; // change if your model's score uses another scale
 const TOP = [
   "USA",
